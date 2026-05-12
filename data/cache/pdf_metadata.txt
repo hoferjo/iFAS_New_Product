@@ -1,0 +1,9 @@
+=== METADATA ===
+
+Author: P.Theubet
+Creator: Autodesk Inventor Professional 2026
+Producer: Autodesk Inventor Professional 2026
+CreationDate: D:20260217000000Z
+
+=== DOCUMENT INFO ===
+Total Pages: 1

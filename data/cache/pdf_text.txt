@@ -1,0 +1,128 @@
+--- PAGE 1 ---
+12                                                                           11                                                                           10                                                                            9                                                                             8                                                                             7                                                                             6                                                                             5                                                                             4                                                                             3                                                                             2                                                                             1
+Wärmebehandlung: -
+Oberflächenbehandlung: feuerverzinkt
+(579, 9)
+H                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              H
+418
+A                                                                                                                                                                                                                                                                                        1.     Fertigungsschritt
+B    (    1    :    2    )
+5
+6
+70
+)
+3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     2
+)                                                                                                                   1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           7                                       1
+3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             (
+,
+7
+2
+2
+(
+20
+G                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              G
+0
+3
+12
+A
+50
+980
+40
+0
+3                                                             )
+1
+3,
+(
+F                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              F
+2
+0
+(116, 8)
+80
+2.     Fertigungsschritt
+C    (    1    :    2    )
+100
+(Rechteck  ausschnitte  nicht  verschweissen)
+7
+5
+8
+E                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              20                                                                                           E
+10                      9 x 50
+)
+1
+6                                                                                             )                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  70
+5
+(
+,
+2
+1
+(
+Zum  Schweissen  Drehlager
+8
+3                                                                                                                                                                                                                                                                                                                                                                                                                                               30
+mit  Stab  Ø30  ausrichten
+6                                                                                                                                                                                                                                             8     8
+1
+9                                                                                                                                                                                                                                             3     0
+4
+9                                                                                                                         3        3)                                                                                                 2     4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 30
+6        8
+2        3
+(       Zum  Schweissen  Drehlager
+80
+mit  Stab  Ø30  ausrichten
+D                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              D
+(12, 5)
+5
+60
+5
+90
+8
+100
+70
+110
+A - A    (    1    :    2    )
+3.     Fertigungsschritt
+80
+10
+C                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              C
+C
+B
+5
+3                                                                                                                                                                                                                                                      a 4
+Nicht   gekennzeichnete   Schweissnähte:
+110     2    Drehlager Dozerschild                             E 355 EN 10297 - 1              026060225 -
+(DIN 16292448)
+100     2    Stützrohr Dozerschild                              S 355 J 2 H EN 10210          026060222 -
+90      1    Querrohr Dozerschild                              S 355 J 2 H EN 10210          026060221 -
+80      2    Spickel Dozerschild                                  1.0570 S 355 J 2 G 3 C           026060217 -
+5  °                                                                                                                                                                                                                                                                                                                                                                                    70      2    Seitenblech Dozerschild                          1.0570 S 355 J 2 G 3 C           026060216 -
+4
+60      4    Anlenkplatte Dozerschild                        1.0570 S 355 J 2 G 3 C           026060215 -
+8
+B                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        50      1    Bodenleiste Dozerschild                          1.0570 S 355 J 2 G 3 C           026060214 -                                                            B
+40      1    Verstärkung Dozerschild.ipt                    1.0570 S 355 J 2 G 3 C           026060213 -
+30      1    Grundblech Dozerschild                          1.0570 S 355 J 2 G 3 C           026060212 -
+20      1    Dozerschild                                               1.0570 S 355 J 2 G 3 C           026060211 -
+10      2    Kegelschmiernippel Form C                   Stahl, weich                        DIN 71412 - CM 8 x 1       (K + W, Art.Nr.
+kegeligkurz                        674064700)
+Pos  Anz                        Bezeichnung                                     Werkstoff                         Modell   Norm                    Bemerkung
+)     5
+0
+2                                                                                                                                                                                                                                                             Massstab:1:3                                   Gewicht:44.18 kg
+3                                                                                                                                                 Das Urheberrechtandieser Zeichnung, diedem Empfängerpersönlich
+(                                                                                                                                                 anvertrautwird, verbleibtunserer Firma.Ohneunsereschriftliche
+Genehmigungdarfdie Zeichnungwederkopiertnochvervielfältigt,                                                         Allgemeintoleranzen ISO 2768 - m K
+noch Drittpersonenmitgeteiltoderzugänglichgemachtwerden.                                                            Schweisstoleranzen ENISO 13920 - BE
+Datum            Name
+KZW 25 ER
+M 8 x 1  (2 x)                       Ø30.5  (2 x)         Ø12.2  (4 x)                 M 8  (2 x  äussere  Platten)                                                                                                                                                                                                                                                     Gezeichnet  09.02.2026           AS
+Kontrolliert
+Baugrp  Dozerschild  geschw
+Norm
+4.     Fertigungsschritt
+A                                                                                                                                                                                                                                                                                                                Nach   dem   Feuerverzinken   Gewinde   nachschneiden   +   Bohrungen   ausbohren.                                                                                                                                                                                                                JOST  AG                                                                                          1    1     A
+026 0602 02 -
+CH - 3550 Langnau                                                                                                A 1
+Index            Änderungen              Datum         Name      Modell:026060202 - Baugrp Dozerschildgeschw..iam
+Speicherort:X:\CAD\Inventor\Zeichnungsarchiv\026 KZW 25 ER\06 Baugrp Raupenfahrzeug ER\02 Baugrp Dozerschild\026060202 - Baugrp Dozerschildgeschw..idw                                                            DEU
+12                                                                           11                                                                           10                                                                            9                                                                             8                                                                             7                                                                             6                                                                             5                                                                             4                                                                             3                                                                             2                                                                             1

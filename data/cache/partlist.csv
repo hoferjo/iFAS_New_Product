@@ -1,0 +1,12 @@
+Pos;Anz;Bezeichnung;Werkstoff;Modell / Norm;Bemerkung
+110;2;Drehlager Dozerschild;E355;EN 10297 - 1 026 0602 25 -;(DIN 16292448)
+100;2;Stützrohr Dozerschild;S355J2H;EN 10210 026 0602 22 -;
+90;1;Querrohr Dozerschild;S355J2H;EN 10210 026 0602 21 -;
+80;2;Spickel Dozerschild;1.0570 S355J2G3C;026 0602 17 -;
+70;2;Seitenblech Dozerschild;1.0570 S355J2G3C;026 0602 16 -;
+60;4;Anlenkplatte Dozerschild;1.0570 S355J2G3C;026 0602 15 -;
+50;1;Bodenleiste Dozerschild;1.0570 S355J2G3C;026 0602 14 -;
+40;1;Verstärkung Dozerschild.ipt;1.0570 S355J2G3C;026 0602 13 -;
+30;1;Grundblech Dozerschild;1.0570 S355J2G3C;026 0602 12 -;
+20;1;Dozerschild;1.0570 S355J2G3C;026 0602 11 -;
+10;2;Kegelschmiernippel Form C;Stahl, weich;DIN 71412 - CM 8 x 1 kegelig kurz;(K + W, Art.Nr. 674064700)
